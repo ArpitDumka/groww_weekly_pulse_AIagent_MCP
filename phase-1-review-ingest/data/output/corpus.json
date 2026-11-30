@@ -1,29 +1,29 @@
 {
   "report": {
-    "total_rows": 201000,
-    "parsed": 201000,
+    "total_rows": 200000,
+    "parsed": 200000,
     "skipped_malformed": 0,
     "skipped_empty": 0,
     "skipped_out_of_window": 0,
-    "skipped_too_short": 142914,
-    "skipped_has_emoji": 5452,
-    "skipped_non_english": 5135,
+    "skipped_too_short": 142793,
+    "skipped_has_emoji": 5377,
+    "skipped_non_english": 5129,
     "deduped": 9,
-    "capped": 26772,
-    "final_count": 24480,
+    "capped": 26692,
+    "final_count": 24631,
     "by_source": {
-      "play_store": 23610,
+      "play_store": 23761,
       "app_store": 870
     },
     "sources": [
       "app_store",
       "play_store"
     ],
-    "added_this_week": 164,
-    "previous_total": 24316,
-    "corpus_total": 24480,
-    "weeks_accumulated": 16,
-    "last_updated": "2026-11-23T17:24:05.661510+00:00"
+    "added_this_week": 151,
+    "previous_total": 24480,
+    "corpus_total": 24631,
+    "weeks_accumulated": 17,
+    "last_updated": "2026-11-30T18:20:41.514122+00:00"
   },
   "reviews": [
     {
@@ -244824,6 +244824,1516 @@
       "text": "Do not use...it can destroy your life",
       "date": "2025-02-27",
       "app_version": "17.59",
+      "locale": "en"
+    },
+    {
+      "id": "de416f10d71eaa62",
+      "source": "play_store",
+      "rating": 1,
+      "title": "",
+      "text": "I was able to log in to my cousin brother\u2019s account earlier. However, the family account no longer provides an option to select \u201cBrother\u201d as the relationship.",
+      "date": "2026-11-29",
+      "app_version": "18.27.0",
+      "locale": "en"
+    },
+    {
+      "id": "ca5632168783c83c",
+      "source": "play_store",
+      "rating": 1,
+      "title": "",
+      "text": "fraud app. recently in bangalore case, a woman lost 11 lakh in mutual fund recovering money. guys report this app. uninstall it..be aware",
+      "date": "2026-11-29",
+      "app_version": null,
+      "locale": "en"
+    },
+    {
+      "id": "a4b4209d4579abb1",
+      "source": "play_store",
+      "rating": 1,
+      "title": "",
+      "text": "I recently saw news about a Bengaluru woman who faced a serious issue while withdrawing money from Groww. Her portfolio was worth \u20b912.70 lakh, but after trying to withdraw \u20b910 lakh, only \u20b984,508 was shown. The Consumer Commission ordered a refund of \u20b911,85,896 with interest and compensation. This incident raises serious concerns about customer trust and financial security. Groww must ensure transparency, accurate balances, and safe withdrawals. Investors' hard-earned money deserves better!",
+      "date": "2026-11-29",
+      "app_version": "18.27.0",
+      "locale": "en"
+    },
+    {
+      "id": "9433bd14163fa70c",
+      "source": "play_store",
+      "rating": 1,
+      "title": "",
+      "text": "very bad broker all is deley. & froud broker",
+      "date": "2026-11-29",
+      "app_version": "18.27.0",
+      "locale": "en"
+    },
+    {
+      "id": "8cb65386e2f23e85",
+      "source": "play_store",
+      "rating": 5,
+      "title": "",
+      "text": "Best application for easy to use.",
+      "date": "2026-11-29",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "4d9cac5da4af6446",
+      "source": "play_store",
+      "rating": 4,
+      "title": "",
+      "text": "provide the option of In and out between the funds instead of complete withdrawal from one fund then invest into another",
+      "date": "2026-11-29",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "4a12182a1fa7bfbe",
+      "source": "play_store",
+      "rating": 1,
+      "title": "",
+      "text": "STOP spamming the app with unnecessary bloatware stuff that nobody needs... keep it simple . unnecessary flashing useless features are ruining the user experience. or else give users an option to modify their terminal themselves",
+      "date": "2026-11-29",
+      "app_version": "18.27.0",
+      "locale": "en"
+    },
+    {
+      "id": "4450ee437aebba9d",
+      "source": "play_store",
+      "rating": 1,
+      "title": "",
+      "text": "I downloaded the app as a non resident Indian but in the list of countries just found 3.So did as a resident Indian, if not ok want you to deactivate my account on this app. I am an non resident Indian living in Africa so I believe Indians from this region are not eligible. Thanks for letting me know once done.",
+      "date": "2026-11-29",
+      "app_version": null,
+      "locale": "en"
+    },
+    {
+      "id": "3f0d5c92f15e1511",
+      "source": "play_store",
+      "rating": 5,
+      "title": "",
+      "text": "good app one of the best app",
+      "date": "2026-11-29",
+      "app_version": "18.27.0",
+      "locale": "en"
+    },
+    {
+      "id": "3a0a162747d8f01e",
+      "source": "play_store",
+      "rating": 4,
+      "title": "",
+      "text": "overall good, if possible provide tips and introductory training for new commers... it's become more beneficiary for all",
+      "date": "2026-11-29",
+      "app_version": "18.3.1",
+      "locale": "en"
+    },
+    {
+      "id": "358844f338140f0d",
+      "source": "play_store",
+      "rating": 5,
+      "title": "",
+      "text": "I'm also your customer so plz make them safe our money as I listen/ watches news of girl , Amount of money (In million) had been deducted automatically, So oprater application Honestly, it's our humble request",
+      "date": "2026-11-29",
+      "app_version": "18.27.0",
+      "locale": "en"
+    },
+    {
+      "id": "345cb517379e3f0b",
+      "source": "play_store",
+      "rating": 5,
+      "title": "",
+      "text": "It is Beginner Friendly and my first investment app",
+      "date": "2026-11-29",
+      "app_version": "18.8.1",
+      "locale": "en"
+    },
+    {
+      "id": "17295d9d79e3d3cd",
+      "source": "play_store",
+      "rating": 5,
+      "title": "",
+      "text": "it is best platform for biggeners.any one can use it wisely while angle and upstox have many features so begginers got problem for understanding.",
+      "date": "2026-11-29",
+      "app_version": "18.27.0",
+      "locale": "en"
+    },
+    {
+      "id": "fcc2e035b4c093bf",
+      "source": "play_store",
+      "rating": 5,
+      "title": "",
+      "text": "Very good and easy to understand and invest in market",
+      "date": "2026-11-28",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "f7d1c2a70b9b9f94",
+      "source": "play_store",
+      "rating": 5,
+      "title": "",
+      "text": "A great app to trade & to learn",
+      "date": "2026-11-28",
+      "app_version": "18.27.0",
+      "locale": "en"
+    },
+    {
+      "id": "f4709322af7720c8",
+      "source": "play_store",
+      "rating": 1,
+      "title": "",
+      "text": "bakwas broker h download mt krna pichle 2mahine se apna account re-activate krne ki request kr rha hu mail bhi krke dekh liya support team ko koi solution nhi mil Raha in future me apke sath bhi aisa ho skta h aise me apki holding fas skti h",
+      "date": "2026-11-28",
+      "app_version": null,
+      "locale": "en"
+    },
+    {
+      "id": "ed8d8b709cf0ad18",
+      "source": "play_store",
+      "rating": 1,
+      "title": "",
+      "text": "1000 USD minimum deposit is too high",
+      "date": "2026-11-28",
+      "app_version": "18.27.0",
+      "locale": "en"
+    },
+    {
+      "id": "dfe398ce3295b5de",
+      "source": "play_store",
+      "rating": 1,
+      "title": "",
+      "text": "After the recent news about Groww regarding the Ranjana Priya case, involving incorrect portfolio valuation and withdrawal issues, I am now concerned. I think I should switch to another investment platform, such as Paytm Money or INDmoney. What concerns me even more is that Groww did not resolve her issue until legal action was taken against the company. She finally received her money after a year. I do not want to expose myself to such financial risks or go through similar mental harassment.",
+      "date": "2026-11-28",
+      "app_version": "18.27.0",
+      "locale": "en"
+    },
+    {
+      "id": "d737e3fc1e1b051f",
+      "source": "play_store",
+      "rating": 5,
+      "title": "",
+      "text": "good and easy to understand everything your all fund is one platform",
+      "date": "2026-11-28",
+      "app_version": "18.27.0",
+      "locale": "en"
+    },
+    {
+      "id": "c302ecf3e5dc19d2",
+      "source": "play_store",
+      "rating": 1,
+      "title": "",
+      "text": "Very poor support for US Stocks. There is no option to close my unused $0 balance US Stocks account. Support first wrongly wrote that deleting my Indian Demat would deactivate it. Later, the Escalation Desk admitted it is separate and told me to wait till next quarter (5 months on call). Despite my refusal, they marked my concern as addressed. Please close my US account permanently. Tickets: #28670803, #28860831. Update: No new email received; they are referring to the old email askingme to wait",
+      "date": "2026-11-28",
+      "app_version": "18.27.0",
+      "locale": "en"
+    },
+    {
+      "id": "7e218a117baf1f22",
+      "source": "play_store",
+      "rating": 5,
+      "title": "",
+      "text": "This app is very good and very useful",
+      "date": "2026-11-28",
+      "app_version": "18.28.0",
+      "locale": "en"
+    },
+    {
+      "id": "794f582bff6d01a5",
+      "source": "play_store",
+      "rating": 1,
+      "title": "",
+      "text": "Annual Charges Nill Good but Buy, sell Delevery Charges High My Rating- 10/3",
+      "date": "2026-11-28",
+      "app_version": "18.27.0",
+      "locale": "en"
+    },
+    {
+      "id": "5edc7633a3a054f6",
+      "source": "play_store",
+      "rating": 1,
+      "title": "",
+      "text": "don't use app scame app (thardclass)",
+      "date": "2026-11-28",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "4768a5f3a6e44ded",
+      "source": "play_store",
+      "rating": 5,
+      "title": "",
+      "text": "Excellent App Overall, Deserve to be an Number One",
+      "date": "2026-11-28",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "4388e186be52b1b9",
+      "source": "play_store",
+      "rating": 5,
+      "title": "",
+      "text": "Good User Interface, Easy to use.",
+      "date": "2026-11-28",
+      "app_version": "18.27.0",
+      "locale": "en"
+    },
+    {
+      "id": "12ae4192d9d3bb20",
+      "source": "play_store",
+      "rating": 5,
+      "title": "",
+      "text": "app is use esey and user friendly",
+      "date": "2026-11-28",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "f6711873bd1489fe",
+      "source": "play_store",
+      "rating": 4,
+      "title": "",
+      "text": "Love it. Investment is much interesting with this app. But I don't know it is a feature or big, that when switching view mode on portfolio like investment amount or return or day change, it does not persist accross app restart. I would love the percentage mode to be default instead of actual amount.",
+      "date": "2026-11-27",
+      "app_version": "18.27.0",
+      "locale": "en"
+    },
+    {
+      "id": "f473cb8931d74474",
+      "source": "play_store",
+      "rating": 1,
+      "title": "",
+      "text": "Disaster with USD transfer. When I initiated the transfer the app told 2 days from ICICI Bank. Then they changed it to 3, 4 and 5 and I am yet to receive my money many days after my bank confirmed the transfer. Groww is holding onto your money (that too forex) dubiously. Please don't go by the high rating. If you check you can see most 5 star is doubtful or fake P.S: I have sent all details in email. Now please prioritize it",
+      "date": "2026-11-27",
+      "app_version": "18.27.0",
+      "locale": "en"
+    },
+    {
+      "id": "f086711e3cd77d88",
+      "source": "play_store",
+      "rating": 5,
+      "title": "",
+      "text": "i like this app... super screen presence... and essy can drow the lines..",
+      "date": "2026-11-27",
+      "app_version": null,
+      "locale": "en"
+    },
+    {
+      "id": "ef4081c1334f5fd5",
+      "source": "play_store",
+      "rating": 1,
+      "title": "",
+      "text": "why groww does not implement the same tradingview,screener similar functionality with minimum fees for their customers,as we are paying thousands of rupees other platforms too .",
+      "date": "2026-11-27",
+      "app_version": "18.27.0",
+      "locale": "en"
+    },
+    {
+      "id": "d9b1fb61622feca3",
+      "source": "play_store",
+      "rating": 5,
+      "title": "",
+      "text": "good experience specially on mutual funds",
+      "date": "2026-11-27",
+      "app_version": "18.27.0",
+      "locale": "en"
+    },
+    {
+      "id": "cfa606e549789964",
+      "source": "play_store",
+      "rating": 4,
+      "title": "",
+      "text": "Hi Groww Team, I am writing to suggest a new feature for the Mutual Funds dashboard. Currently, Groww allows users to create custom sub-portfolios to organize stock holdings, which is very helpful for tracking different strategies and goals. However, this feature is not yet available for mutual fund holdings. It would be great if you could introduce custom portfolios, folders, or tags for mutual funds as well. This would allow investors to group their funds by personal goals (such as Retiremen",
+      "date": "2026-11-27",
+      "app_version": null,
+      "locale": "en"
+    },
+    {
+      "id": "c4e0964a4f408e44",
+      "source": "play_store",
+      "rating": 1,
+      "title": "",
+      "text": "Spoke to groww customer care twice this morning regarding charges and transfer-in charges of shifting my high value NCD portfolio from another demat account. Both agents assured me that I would receive email confirmation today and till now nothing has been received. Disappointing response even before I have completed onboarding. I have paused the KYC verification.",
+      "date": "2026-11-27",
+      "app_version": "18.27.0",
+      "locale": "en"
+    },
+    {
+      "id": "baf3f6b628db154c",
+      "source": "play_store",
+      "rating": 5,
+      "title": "",
+      "text": "best of all aap I really love it it's very helpful as well as essay",
+      "date": "2026-11-27",
+      "app_version": "17.98.0",
+      "locale": "en"
+    },
+    {
+      "id": "b31a1930f7150601",
+      "source": "play_store",
+      "rating": 1,
+      "title": "",
+      "text": "my credit card details were got accessed by scammers using this app! avoid at all cost",
+      "date": "2026-11-27",
+      "app_version": null,
+      "locale": "en"
+    },
+    {
+      "id": "a7c2200d75ffad9e",
+      "source": "play_store",
+      "rating": 1,
+      "title": "",
+      "text": "very bad app, too much expensive, charges are high, They use AI Kind of logic, Buy price immediately drop after buying, Do not use it.",
+      "date": "2026-11-27",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "a6462b5cb35d3463",
+      "source": "play_store",
+      "rating": 5,
+      "title": "",
+      "text": "Excellent apps for trading, simple and easy to use but every powerful tool.",
+      "date": "2026-11-27",
+      "app_version": "18.27.0",
+      "locale": "en"
+    },
+    {
+      "id": "9d7ce40c2186f3ab",
+      "source": "play_store",
+      "rating": 3,
+      "title": "",
+      "text": "My bank is not showing while activating F&O Please look into this",
+      "date": "2026-11-27",
+      "app_version": "18.27.0",
+      "locale": "en"
+    },
+    {
+      "id": "8d180f81fdf2c42c",
+      "source": "play_store",
+      "rating": 5,
+      "title": "",
+      "text": "It is downloaded many times but auto redownload on 100",
+      "date": "2026-11-27",
+      "app_version": "18.21.1",
+      "locale": "en"
+    },
+    {
+      "id": "8abee170fe3eb3c6",
+      "source": "play_store",
+      "rating": 1,
+      "title": "",
+      "text": "total manipulation by Groww and Company",
+      "date": "2026-11-27",
+      "app_version": null,
+      "locale": "en"
+    },
+    {
+      "id": "8a011ed0de697ba4",
+      "source": "play_store",
+      "rating": 5,
+      "title": "",
+      "text": "swp option is missing please add",
+      "date": "2026-11-27",
+      "app_version": "18.27.0",
+      "locale": "en"
+    },
+    {
+      "id": "7c40033699522f17",
+      "source": "play_store",
+      "rating": 4,
+      "title": "",
+      "text": "everything is fine. but i request you, horizontal krte time \"P&L\" and \"chain option\" bhi show hoga to ham horizontal walo k liye or bhi better ho skta h. thankyou..!!",
+      "date": "2026-11-27",
+      "app_version": "18.27.0",
+      "locale": "en"
+    },
+    {
+      "id": "7257c419260ee71f",
+      "source": "play_store",
+      "rating": 1,
+      "title": "",
+      "text": "bekar app. ghatiya app. shame on this kind of app. zero\u2b50 to this app. bilkul bekar app hai. don't trust this kind of app. option nhi hai main toh zero \u2b50 hi doonga. sebi ko monitoring karni chahiye inn apps par. worst app",
+      "date": "2026-11-27",
+      "app_version": "18.27.0",
+      "locale": "en"
+    },
+    {
+      "id": "70a7426e8e3d2170",
+      "source": "play_store",
+      "rating": 1,
+      "title": "",
+      "text": "mtf brokerage charges is to high",
+      "date": "2026-11-27",
+      "app_version": "18.27.0",
+      "locale": "en"
+    },
+    {
+      "id": "6e1bdb0fe5300e8a",
+      "source": "play_store",
+      "rating": 4,
+      "title": "",
+      "text": "Good user friendly trading or investing app",
+      "date": "2026-11-27",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "6bfb217af86a7f6d",
+      "source": "play_store",
+      "rating": 5,
+      "title": "",
+      "text": "seamless integration and best to use",
+      "date": "2026-11-27",
+      "app_version": null,
+      "locale": "en"
+    },
+    {
+      "id": "6b44764ba190f91f",
+      "source": "play_store",
+      "rating": 5,
+      "title": "",
+      "text": "very good and 5 Star costomer care",
+      "date": "2026-11-27",
+      "app_version": "18.27.0",
+      "locale": "en"
+    },
+    {
+      "id": "634991a6efa0e4bd",
+      "source": "play_store",
+      "rating": 1,
+      "title": "",
+      "text": "Privacy Concerns \u2013 Suspected Leakage of Customer Data to Third Parties I had stopped investing through Groww for the past year and resumed investing only last month. However, on the very same day that I booked a loss on my investment, I unexpectedly received a call from an investment tips agency.",
+      "date": "2026-11-27",
+      "app_version": "18.27.0",
+      "locale": "en"
+    },
+    {
+      "id": "5f8611dc4c52768f",
+      "source": "play_store",
+      "rating": 3,
+      "title": "",
+      "text": "pls bring the bar replay feature. it would be helpful . also the brokerage charges needs to be reduced . it is like 50-60 ruppes pdr trade which is insane . other than this the app is good.",
+      "date": "2026-11-27",
+      "app_version": "18.27.0",
+      "locale": "en"
+    },
+    {
+      "id": "1f428e8bf557a376",
+      "source": "play_store",
+      "rating": 4,
+      "title": "",
+      "text": "Wonderful app, great UX and has pretty much everything you'd expect from such an app. The only drawback I see is during authentication, it always triggers the face unlock and disables fingerprint auth for the first few seconds until face unlock fails (it's too dark or my face is covered). Every other app shows face and fingerprint auth simultaneously, but the groww app purposefully delaying fingerprint unlock is a downside for me",
+      "date": "2026-11-27",
+      "app_version": null,
+      "locale": "en"
+    },
+    {
+      "id": "15aa7cf59de19990",
+      "source": "play_store",
+      "rating": 5,
+      "title": "",
+      "text": "India's no 1 exchange for better understanding terminology and trading experience",
+      "date": "2026-11-27",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "137c1e01143ce896",
+      "source": "play_store",
+      "rating": 1,
+      "title": "",
+      "text": "this is a cheating platform, nothing is fair, they only cheat the customers & rob their money, I have enough experiences with them. customer service is less than 0 rating. worst app, avoid using it.",
+      "date": "2026-11-27",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "131c79bea075c3e8",
+      "source": "play_store",
+      "rating": 5,
+      "title": "",
+      "text": "this app is amazing and very much interesting also",
+      "date": "2026-11-27",
+      "app_version": "18.27.0",
+      "locale": "en"
+    },
+    {
+      "id": "f8ccfdf14d68d53e",
+      "source": "play_store",
+      "rating": 1,
+      "title": "",
+      "text": "The Groww app manipulates stock prices and trade execution, and also restricts or controls user activity during critical moments.",
+      "date": "2026-11-26",
+      "app_version": null,
+      "locale": "en"
+    },
+    {
+      "id": "e4bd2c18f1c888ab",
+      "source": "play_store",
+      "rating": 5,
+      "title": "",
+      "text": "very good and easy to understand",
+      "date": "2026-11-26",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "dc2c78a13573a2ed",
+      "source": "play_store",
+      "rating": 1,
+      "title": "",
+      "text": "REALITY LOOT BY GROWW . ALL BROKERAGE APP TAKING ON INTRADAY AND EQUITY.05% OR 20 BUT GROWW TAKING .1% OR 20 WITHOUT PRIOR NOTICE. AFTER LISTING ON MARKET GROWW NOT LISTENING OF CLIENTS. ITS NEED MONEY AT ANY COST SO AVOID THIS APP FROM YOUR TRADING AND INVESTMENT",
+      "date": "2026-11-26",
+      "app_version": "18.27.0",
+      "locale": "en"
+    },
+    {
+      "id": "d62b4eb53070ff38",
+      "source": "play_store",
+      "rating": 5,
+      "title": "",
+      "text": "App is Great and is user friendly.",
+      "date": "2026-11-26",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "d2e82b8f20734349",
+      "source": "play_store",
+      "rating": 4,
+      "title": "",
+      "text": "I would like to request an improvement in the Scalper Mode feature. While placing a trade, the Stop Loss (SL) and Take Profit (TP) should be displayed in \u20b9 (amount) instead of only showing points or price levels. This will help scalpers easily understand the potential profit and loss in real-time and manage their risk more effectively. Please consider adding this feature in a future update. Thank you!",
+      "date": "2026-11-26",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "d1006e6435dd3c6f",
+      "source": "play_store",
+      "rating": 1,
+      "title": "",
+      "text": "Since the day I made an account and bought a trade, spam calls are being bombarded my whole day. And they people know what trade I've bought, what kind of privacy and security is it ? Disgusting experience, shouldn't have downloaded it.",
+      "date": "2026-11-26",
+      "app_version": null,
+      "locale": "en"
+    },
+    {
+      "id": "9ebba7dd915011af",
+      "source": "play_store",
+      "rating": 5,
+      "title": "",
+      "text": "I am speechless but the grow should add time in his chat like trading view time counting.and split chat without any charges. I need this so much .. if I tell other facilities then It is just awesome",
+      "date": "2026-11-26",
+      "app_version": "18.13.2",
+      "locale": "en"
+    },
+    {
+      "id": "9e545052f1b0c6d9",
+      "source": "play_store",
+      "rating": 1,
+      "title": "",
+      "text": "Don't use Too much glitch on sclaping and it's charge 20 rupees",
+      "date": "2026-11-26",
+      "app_version": null,
+      "locale": "en"
+    },
+    {
+      "id": "81d96116a61ef2d0",
+      "source": "play_store",
+      "rating": 1,
+      "title": "",
+      "text": "haishki candal very slow plz fix problems live price not haikin ashi candal very slow ur chart am use dhan best broker groww chart very slow trading view",
+      "date": "2026-11-26",
+      "app_version": null,
+      "locale": "en"
+    },
+    {
+      "id": "818a8aa7662eeae1",
+      "source": "play_store",
+      "rating": 5,
+      "title": "",
+      "text": "excellent U I but change are high",
+      "date": "2026-11-26",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "7e4f1c68189d60e2",
+      "source": "play_store",
+      "rating": 5,
+      "title": "",
+      "text": "Very easy to use and user friendly.",
+      "date": "2026-11-26",
+      "app_version": "18.16.1",
+      "locale": "en"
+    },
+    {
+      "id": "7da096cf4800b0a3",
+      "source": "play_store",
+      "rating": 5,
+      "title": "",
+      "text": "It's very easy to operate and good experiences to be with it (Groww).",
+      "date": "2026-11-26",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "7c0b0790aa38f1e6",
+      "source": "play_store",
+      "rating": 1,
+      "title": "",
+      "text": "this application use to do thefts from the balance",
+      "date": "2026-11-26",
+      "app_version": "18.22.1",
+      "locale": "en"
+    },
+    {
+      "id": "7648053e81d40dab",
+      "source": "play_store",
+      "rating": 5,
+      "title": "",
+      "text": "best app so far helps in everything sometimes even pay me for using",
+      "date": "2026-11-26",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "74664c58de80894b",
+      "source": "play_store",
+      "rating": 1,
+      "title": "",
+      "text": "kindly improve UI and UX design",
+      "date": "2026-11-26",
+      "app_version": "18.27.0",
+      "locale": "en"
+    },
+    {
+      "id": "61ce5fb45384dc73",
+      "source": "play_store",
+      "rating": 5,
+      "title": "",
+      "text": "great experience..just one click and you can get anuthinh you want..its the most easy and accessible app for your dmat account..i have ever worked on.",
+      "date": "2026-11-26",
+      "app_version": "18.22.1",
+      "locale": "en"
+    },
+    {
+      "id": "5c3be68dbf0ede36",
+      "source": "play_store",
+      "rating": 5,
+      "title": "",
+      "text": "good app making investing simple and easy",
+      "date": "2026-11-26",
+      "app_version": "18.21.1",
+      "locale": "en"
+    },
+    {
+      "id": "51b250efacf76162",
+      "source": "play_store",
+      "rating": 5,
+      "title": "",
+      "text": "Software is good to execute trading fastly and informative",
+      "date": "2026-11-26",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "49447efe43c42889",
+      "source": "play_store",
+      "rating": 5,
+      "title": "",
+      "text": "very useful aap and trust full",
+      "date": "2026-11-26",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "4736f83884fce368",
+      "source": "play_store",
+      "rating": 5,
+      "title": "",
+      "text": "very essay and clear brokrage plate form",
+      "date": "2026-11-26",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "435cb1169726ec1a",
+      "source": "play_store",
+      "rating": 2,
+      "title": "",
+      "text": "few weeks back:This app is getting slow in execution. i have faced quite a few times and invited loss. Company n eds to work on it as highest priority. The lag has not just happened for 1 days but few days together. 26th Nov: App is not reliable l. when I tried coming out it is giving refresh messages and once again got into loss. support team looks like govt department now. better try other like sahi or lemon or other new",
+      "date": "2026-11-26",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "3650e47a44a2bc0c",
+      "source": "play_store",
+      "rating": 3,
+      "title": "",
+      "text": "Everything's fine, i need futures to add in the basket , please add that option, still it's not available. Guys please it",
+      "date": "2026-11-26",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "3085e925e60943e1",
+      "source": "play_store",
+      "rating": 1,
+      "title": "",
+      "text": "The modification of Target and Stop loss feature is a scam. Even when you update the target in a trade, they will not modify it but place a new order and it will also get executed even when your modified target hits. I will mail to the consumer forum because you are misleading the consumers.",
+      "date": "2026-11-26",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "2527f091ae5274d9",
+      "source": "play_store",
+      "rating": 5,
+      "title": "",
+      "text": "if alert is came in notification it's not opening in app for that stock",
+      "date": "2026-11-26",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "24b2fe209d2c496b",
+      "source": "play_store",
+      "rating": 1,
+      "title": "",
+      "text": "all is ok , but Delayed payment charges is high",
+      "date": "2026-11-26",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "1d3327c139f146b9",
+      "source": "play_store",
+      "rating": 1,
+      "title": "",
+      "text": "this is a fraud company. they recently wiped off 11.85 lakhs from an investor when she tried to withdraw the funds and refused to refund the amt from her portfolio. They lost the case in consumer court today 26th Nov. DO NOT INSTALL",
+      "date": "2026-11-26",
+      "app_version": "17.85",
+      "locale": "en"
+    },
+    {
+      "id": "08b86288fa254b29",
+      "source": "play_store",
+      "rating": 5,
+      "title": "",
+      "text": "fabulous experience, buy and sell was so quick and accurate.. strongly recommend",
+      "date": "2026-11-26",
+      "app_version": "18.27.0",
+      "locale": "en"
+    },
+    {
+      "id": "052c069a93339d35",
+      "source": "play_store",
+      "rating": 3,
+      "title": "",
+      "text": "Make the app a little stable and make the option chain a little more advanced and the interface in it, make it a little more advanced, make it a little more advice type, you must update it.Give a major update to the app so that the entire interface changes and it feels better.",
+      "date": "2026-11-26",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "f00f8138b9a168cb",
+      "source": "play_store",
+      "rating": 5,
+      "title": "",
+      "text": "excellent...10/10..investing through this app since 2022 years..4 years journey with groww..trustable and user friendly...I am happy with this app.",
+      "date": "2026-11-25",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "dc5c4a1153a903bd",
+      "source": "play_store",
+      "rating": 4,
+      "title": "",
+      "text": "best for the sip investors allow to monitor and manage the sip assets",
+      "date": "2026-11-25",
+      "app_version": "18.15.1",
+      "locale": "en"
+    },
+    {
+      "id": "ce89780b2ffb021b",
+      "source": "play_store",
+      "rating": 1,
+      "title": "",
+      "text": "WORST app it controls our Google account data - it is not fair It has No access to excess through mobile no. OTP basis Infect other portals companies gives easily excess to our account through OTP base - they also don't use our Google account data",
+      "date": "2026-11-25",
+      "app_version": "17.12",
+      "locale": "en"
+    },
+    {
+      "id": "ca9df8dc3a8ded3d",
+      "source": "play_store",
+      "rating": 5,
+      "title": "",
+      "text": "sir please 1dollar s minimum deposited on us",
+      "date": "2026-11-25",
+      "app_version": null,
+      "locale": "en"
+    },
+    {
+      "id": "be04dbe5010c3960",
+      "source": "play_store",
+      "rating": 5,
+      "title": "",
+      "text": "Deal with real time on real price",
+      "date": "2026-11-25",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "a1c42a4b2d093047",
+      "source": "play_store",
+      "rating": 3,
+      "title": "",
+      "text": "Though the app has been easy to navigate however it was been crashing a lot recently and I haven't been able to access for 3 days now. please look into it.",
+      "date": "2026-11-25",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "9a76414c0cb2d58e",
+      "source": "play_store",
+      "rating": 4,
+      "title": "",
+      "text": "I am a beginner off this.... But it's easy to understand the app , but investment is highly risk so knowledge is important.\"Be sure Be safe\"",
+      "date": "2026-11-25",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "970df2279a37fee1",
+      "source": "play_store",
+      "rating": 1,
+      "title": "",
+      "text": "Groww is deducting money with excuse of technical glitche. Today in times of India read the article and court order groww to return customer witha additional 6% interest rate. why so? please mail everyone registered with groww. otherwise it's dangerous to invest via groww.",
+      "date": "2026-11-25",
+      "app_version": "18.12.1",
+      "locale": "en"
+    },
+    {
+      "id": "8814ec6f88c71802",
+      "source": "play_store",
+      "rating": 5,
+      "title": "",
+      "text": "Great apps, I am greateful to Groww",
+      "date": "2026-11-25",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "83285ce63ddb56a3",
+      "source": "play_store",
+      "rating": 1,
+      "title": "",
+      "text": "very bad apps , very bad experience with grow don't get anyone ,very very bad experience with grow don't get anyone please",
+      "date": "2026-11-25",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "7910926009a0b044",
+      "source": "play_store",
+      "rating": 3,
+      "title": "",
+      "text": "Groww is good but two things I will suggest in desktop website 1. After place trade in website there is no option to drag and drop SL and Target,2 .All drawing get deletes after leaving the page ,please update with this features",
+      "date": "2026-11-25",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "6c4893b68e5757a1",
+      "source": "play_store",
+      "rating": 5,
+      "title": "",
+      "text": "Simple, clean, minimal ui also beginners friendly. Love this app coz i invest and forget (not everyday/ month inverter). In the race of ai, where everyone is pushing in ai this ai that, glad they didn't add ai in everything",
+      "date": "2026-11-25",
+      "app_version": "18.19.2",
+      "locale": "en"
+    },
+    {
+      "id": "353f9efb82fbd070",
+      "source": "play_store",
+      "rating": 1,
+      "title": "",
+      "text": "I want a new grow app18.27.0 version which I can't get on playstore",
+      "date": "2026-11-25",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "2671a632ee63cd0f",
+      "source": "play_store",
+      "rating": 5,
+      "title": "",
+      "text": "best experience with groww and easily all options in available equity, commodity, MF etc.",
+      "date": "2026-11-25",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "fc4efe8b340ca7da",
+      "source": "play_store",
+      "rating": 4,
+      "title": "",
+      "text": "nice app working very good but intraday brokerage charges are very high.",
+      "date": "2026-11-24",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "dedd0104413a9d38",
+      "source": "play_store",
+      "rating": 5,
+      "title": "",
+      "text": "good exit works in different ways",
+      "date": "2026-11-24",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "dbcf90174ce2231b",
+      "source": "play_store",
+      "rating": 5,
+      "title": "",
+      "text": "Been using Groww for my mutual fund SIPs and stock investments, and the experience has been super smooth. The interface is clean, clutter-free, and very easy for beginners to understand. Zero AMC and commission-free direct mutual funds are a huge plus. Great app for long-term investors!",
+      "date": "2026-11-24",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "c5d26803b37cc895",
+      "source": "play_store",
+      "rating": 1,
+      "title": "",
+      "text": "glich issue during MCX market,, sl and tg on chart drag system is not applicable, customer support team not help any issue, yesterday during silver expiry ,glich in groww platform 9,15pm, other platform inform coustomer,, but groww team not informed me,, so need to improve,, thanks",
+      "date": "2026-11-24",
+      "app_version": "18.27.0",
+      "locale": "en"
+    },
+    {
+      "id": "b541eac1f73ca97d",
+      "source": "play_store",
+      "rating": 4,
+      "title": "",
+      "text": "help full to manage all you need",
+      "date": "2026-11-24",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "a79f03fc4de5fb81",
+      "source": "play_store",
+      "rating": 5,
+      "title": "",
+      "text": "Day by day grow app is improving lot . it much easier to use . please add multichart option when we open chart window.. otherwise it is superb and fantastic.",
+      "date": "2026-11-24",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "932da84ff03147af",
+      "source": "play_store",
+      "rating": 4,
+      "title": "",
+      "text": "so far so good with the latest update(portfolio performance and analysis etc). I would like to add a cherry on top of this. Which would be a Calender with all the market holidays for at least 5years? Investors can plan their investments way better with more information about things that effect their portfolio. ThankYou.",
+      "date": "2026-11-24",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "81ec101a63d60e12",
+      "source": "play_store",
+      "rating": 5,
+      "title": "",
+      "text": "My experience with Groww has been really good so far. The platform is simple, smooth, and easy to navigate, which makes investing feel much less complicated. I especially like how easily I can track my investments, check my portfolio, and access different options in one place. The overall interface is clean and user-friendly, and the experience has been convenient and hassle-free. Overall, Groww has been a reliable and comfortable platform for my investing journey.",
+      "date": "2026-11-24",
+      "app_version": null,
+      "locale": "en"
+    },
+    {
+      "id": "5d71674fbd591b0f",
+      "source": "play_store",
+      "rating": 4,
+      "title": "",
+      "text": "To invest in international stocks, we need to add minimum amount of 1000 dollars, which is nearly 92000 indian rupees. If it is reduced to alteast 100 dollars it will be good.",
+      "date": "2026-11-24",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "5c8e99e61a542cf7",
+      "source": "play_store",
+      "rating": 1,
+      "title": "",
+      "text": "The problem is not the app itself. It is the company. I added money to buy US stocks. The app said processing will take up to 3 days. Then they corrected it to 5 days. It has been 13 days since money was deducted from my bank account... The customer care also keeps lying about the timeline. I know there are issues with banks so I requested for specifics as to where my money is stuck. They don't have a workflow for that. Why are these amateurs allowed to operate in this space?",
+      "date": "2026-11-24",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "4e33dfb433c3c403",
+      "source": "play_store",
+      "rating": 4,
+      "title": "",
+      "text": "they automatically changed direct funds to regular fund",
+      "date": "2026-11-24",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "19d4d9ec9978dced",
+      "source": "play_store",
+      "rating": 5,
+      "title": "",
+      "text": "Best app for invest money in mutual fund and stock market",
+      "date": "2026-11-24",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "0d11cf6f2fbee04b",
+      "source": "play_store",
+      "rating": 4,
+      "title": "",
+      "text": "App Is Multifunctional, One In all Platform ... Excellent Job, only 2 Small Request....first Plz Increase Your Watchlist Capacity it's is not sufficient we add only 100 Stock in Per list ..other Broker Given more capacity.....Add US stock Charts...",
+      "date": "2026-11-24",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "058ca68c9003d6b1",
+      "source": "play_store",
+      "rating": 5,
+      "title": "",
+      "text": "basic good but improvement hona hai aapko",
+      "date": "2026-11-24",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "008c5969477beb39",
+      "source": "play_store",
+      "rating": 5,
+      "title": "",
+      "text": "BONDS portfolio updates are my special interest and I find groww platform useful to monitor my Bonds investments And track them. Great",
+      "date": "2026-11-24",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "f23a4a53bc559afe",
+      "source": "play_store",
+      "rating": 1,
+      "title": "",
+      "text": "grow stole money, take the deposit and not reflecting in my account and harassing the customer. I am waiting since 2 weeks for deposit to reflect. 2 WEEKS FOR A DEPOSIT. Complete harashment to a customer. ticket no - 28820536 i should be file a legal case",
+      "date": "2026-11-23",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "d232ff6778b566d0",
+      "source": "play_store",
+      "rating": 1,
+      "title": "",
+      "text": "it is best but need to be better",
+      "date": "2026-11-23",
+      "app_version": "18.27.0",
+      "locale": "en"
+    },
+    {
+      "id": "c2b5807ce8f92fb0",
+      "source": "play_store",
+      "rating": 1,
+      "title": "",
+      "text": "pls never use this plateform for investments",
+      "date": "2026-11-23",
+      "app_version": null,
+      "locale": "en"
+    },
+    {
+      "id": "ba6ecdd882002c89",
+      "source": "play_store",
+      "rating": 4,
+      "title": "",
+      "text": "one of the best i ever seen",
+      "date": "2026-11-23",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "b981f3e6c0f9cf84",
+      "source": "play_store",
+      "rating": 1,
+      "title": "",
+      "text": "one off worst appp ......they charge toooo much in comparison to other app ........don't install it",
+      "date": "2026-11-23",
+      "app_version": "17.70",
+      "locale": "en"
+    },
+    {
+      "id": "b5c95e30de7c9e6a",
+      "source": "play_store",
+      "rating": 3,
+      "title": "",
+      "text": "App is nice. need improvement where we can place market prices execution post market hours.",
+      "date": "2026-11-23",
+      "app_version": null,
+      "locale": "en"
+    },
+    {
+      "id": "aa804aea6abf548b",
+      "source": "play_store",
+      "rating": 1,
+      "title": "",
+      "text": "This app is a joke. It's constantly unresponsive to the point where you cannot even navigate anything. Such incompetent service. Every time I open it, it's stuck on the home screen. I can't even search or switch anywhere else.",
+      "date": "2026-11-23",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "a1b2ef37cd691f0d",
+      "source": "play_store",
+      "rating": 4,
+      "title": "",
+      "text": "update with multiple screen window for charts",
+      "date": "2026-11-23",
+      "app_version": null,
+      "locale": "en"
+    },
+    {
+      "id": "9b6dbaa5cf596d5a",
+      "source": "play_store",
+      "rating": 5,
+      "title": "",
+      "text": "Easy to use amd good support",
+      "date": "2026-11-23",
+      "app_version": "18.22.1",
+      "locale": "en"
+    },
+    {
+      "id": "9a933dc4c5f58df4",
+      "source": "play_store",
+      "rating": 1,
+      "title": "",
+      "text": "never invest in Indian stock market its only make you poor invest in fd atleast your money is safe",
+      "date": "2026-11-23",
+      "app_version": null,
+      "locale": "en"
+    },
+    {
+      "id": "968b489c0efe9fd4",
+      "source": "play_store",
+      "rating": 5,
+      "title": "",
+      "text": "I just have to describe about this app is it is awesome and always running smoothly..so Thank you..",
+      "date": "2026-11-23",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "955ace9cdfc61652",
+      "source": "play_store",
+      "rating": 5,
+      "title": "",
+      "text": "easy interface as compared to other apps",
+      "date": "2026-11-23",
+      "app_version": "18.21.1",
+      "locale": "en"
+    },
+    {
+      "id": "8ceba6667caa5268",
+      "source": "play_store",
+      "rating": 5,
+      "title": "",
+      "text": "I am women, I groww my life.",
+      "date": "2026-11-23",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "899b8db0d45a7bba",
+      "source": "play_store",
+      "rating": 3,
+      "title": "",
+      "text": "Please don't make story of what's new in update. Simply list down new features.",
+      "date": "2026-11-23",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "7ffdb6acc8bedf0e",
+      "source": "play_store",
+      "rating": 3,
+      "title": "",
+      "text": "some times app will not loading the present price",
+      "date": "2026-11-23",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "5f5776905019023a",
+      "source": "play_store",
+      "rating": 1,
+      "title": "",
+      "text": "the app is rigged. sometimes they will exit your trades during expiry without any reason. I had a tatapower put bought since a month. as if started getting in profit, they exited it without any reason. I had no stop loss added nor a safe exit.",
+      "date": "2026-11-23",
+      "app_version": null,
+      "locale": "en"
+    },
+    {
+      "id": "4b09e96eabd4a776",
+      "source": "play_store",
+      "rating": 3,
+      "title": "",
+      "text": "easy to use. also easy to lose money. let people understand F&O and MTF before make it accessible.",
+      "date": "2026-11-23",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "472a0fb1f734a0e5",
+      "source": "play_store",
+      "rating": 1,
+      "title": "",
+      "text": "unable to use the app because I don't have any account with \u20b91 balance. how awful human I've to be to not have \u20b91 in my bank account.",
+      "date": "2026-11-23",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "43e2ade4d590a79a",
+      "source": "play_store",
+      "rating": 1,
+      "title": "",
+      "text": "again worst login server and your support team",
+      "date": "2026-11-23",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "437c22c7c234b3eb",
+      "source": "play_store",
+      "rating": 1,
+      "title": "",
+      "text": "1 star because you spam my email inbox and the unsubscribe link doesn't work.",
+      "date": "2026-11-23",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "411d59dae430f08c",
+      "source": "play_store",
+      "rating": 3,
+      "title": "",
+      "text": "now from someday option not available to switch into trading view chart please implement back that option and also add pine script option to add custom indicator",
+      "date": "2026-11-23",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "40c170163f187ee2",
+      "source": "play_store",
+      "rating": 2,
+      "title": "",
+      "text": "1) advance holiday list of exchange is not available in app before fixed delared holiday. 2) brockarage etc A to Z charges should be without hidden charges in buy sell after before in order list.",
+      "date": "2026-11-23",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "34a88cd4c59740d7",
+      "source": "play_store",
+      "rating": 5,
+      "title": "",
+      "text": "please launch experience centres and touch points in solapur",
+      "date": "2026-11-23",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "314bb84100d40360",
+      "source": "play_store",
+      "rating": 2,
+      "title": "",
+      "text": "please give option for removing upi id from ipo application at the time of selection of upi id for mandate",
+      "date": "2026-11-23",
+      "app_version": null,
+      "locale": "en"
+    },
+    {
+      "id": "27b7686b361d955b",
+      "source": "play_store",
+      "rating": 1,
+      "title": "",
+      "text": "very worst groww,mcx 20-11-2026, silver my trading iam selling my pe option not excute,mcx technical issue,23-11-2026 same issue,huge losses my money very worst looting money groww, don't trading in groww",
+      "date": "2026-11-23",
+      "app_version": "18.27.0",
+      "locale": "en"
+    },
+    {
+      "id": "234d2c82ecc0adbd",
+      "source": "play_store",
+      "rating": 5,
+      "title": "",
+      "text": "Easy to use. Recommend to all Indian Citizens.",
+      "date": "2026-11-23",
+      "app_version": "18.27.0",
+      "locale": "en"
+    },
+    {
+      "id": "2195a32a4cc0a2da",
+      "source": "play_store",
+      "rating": 1,
+      "title": "",
+      "text": "because all my portfolio is minus.so it's not good",
+      "date": "2026-11-23",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "19580fcc072a6bbc",
+      "source": "play_store",
+      "rating": 5,
+      "title": "",
+      "text": "very easy to use and good interface and support team I love this plate from",
+      "date": "2026-11-23",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "10dfddf2906309f4",
+      "source": "play_store",
+      "rating": 1,
+      "title": "",
+      "text": "the worst service ever I use...they scam and give me time from last 24 hours.....i buy 30 lot of silver they show only 15 lot I talk with customer care send email do all things they give me time and only time.i also send order transaction history I buy 30 lot but they again told me only see 15 lot when the update will done lot will show..now solve pump 600 to 850 and I lots my Profit money they eat my money...",
+      "date": "2026-11-23",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "02f0af6f864f2e6e",
+      "source": "play_store",
+      "rating": 4,
+      "title": "",
+      "text": "your business income is the best",
+      "date": "2026-11-23",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "997661ea1571827d",
+      "source": "play_store",
+      "rating": 1,
+      "title": "",
+      "text": "grow app me jab SL ORDER lagate hai us time target aur stoploss ek hi saath nahi aata hai. ye update aana chahiye.",
+      "date": "2026-11-22",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "74a2d4db07ac2532",
+      "source": "play_store",
+      "rating": 5,
+      "title": "",
+      "text": "very good aaap for new learner and best for experience",
+      "date": "2026-11-22",
+      "app_version": "17.85",
+      "locale": "en"
+    },
+    {
+      "id": "9428f4a7d17689ad",
+      "source": "play_store",
+      "rating": 5,
+      "title": "",
+      "text": "groww pe na aap ek feature aur add kar dijiye kisi bhi ki intrinsic value bhi fundaments ke saath dikhe ye aur kar dijiye than u are the best in the industry",
+      "date": "2026-11-18",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "e7421f8d26fd6941",
+      "source": "play_store",
+      "rating": 3,
+      "title": "",
+      "text": "legging platefarm app isme high volume trade krne par bhi leg hota h",
+      "date": "2026-11-17",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "e1e973d673de2005",
+      "source": "play_store",
+      "rating": 5,
+      "title": "",
+      "text": "easy to understanding in stock market",
+      "date": "2026-11-17",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "aa9c60fb0cb3ef79",
+      "source": "play_store",
+      "rating": 2,
+      "title": "",
+      "text": "inka sab badya hai sab simple or smooth hai par ye loog charges bhout lete hai or other jese Zerodha,sahi ,dhan ye 10 rupee par order lete hai ye log 20 rupee se bhi jada lete hai per order bhai koi math kholo me khud permanent delete karvaonga account government tax or inka charge apke profit ko kha jate hai baki inka sab sahi hai koi dikkat nhi app me sab proper kaam karta hai charges ki wajah se i don't recommend go for other broker",
+      "date": "2026-11-16",
+      "app_version": "18.25.0",
+      "locale": "en"
+    },
+    {
+      "id": "70c11d2f6294e226",
+      "source": "play_store",
+      "rating": 1,
+      "title": "",
+      "text": "volume indicator not working or oi data",
+      "date": "2026-11-09",
+      "app_version": "18.22.1",
+      "locale": "en"
+    },
+    {
+      "id": "bb7427a97a5d8e22",
+      "source": "play_store",
+      "rating": 1,
+      "title": "",
+      "text": "par month 10 time update update update...",
+      "date": "2026-10-01",
+      "app_version": "18.18.1",
+      "locale": "en"
+    },
+    {
+      "id": "d3447507b29bac33",
+      "source": "play_store",
+      "rating": 1,
+      "title": "",
+      "text": "THERE IS no AI FOR MY DEVICE.",
+      "date": "2026-08-11",
+      "app_version": "18.14.2",
+      "locale": "en"
+    },
+    {
+      "id": "809990343da23059",
+      "source": "play_store",
+      "rating": 5,
+      "title": "",
+      "text": "isme external mutual fund refresh karne ka option pehle work karta tha jo bahut accha tha. ab ye option kaam nahi karta hai kiraya ise pehle jesa karde.",
+      "date": "2026-03-25",
+      "app_version": "18.5.0",
+      "locale": "en"
+    },
+    {
+      "id": "9d7e03e4013b40c7",
+      "source": "play_store",
+      "rating": 1,
+      "title": "",
+      "text": "Bhaut bekar hai kyunki mere account me 100 rupaye pade hue the aur dusre din deha to -36 laga pada hai",
+      "date": "2025-08-19",
+      "app_version": null,
       "locale": "en"
     }
   ]
